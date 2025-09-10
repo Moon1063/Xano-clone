@@ -21,4 +21,7 @@ h3{
 }
 .lang{
     display: flex;
+    justify-content: space-between;
+    border: solid red;
+    padding-right: 82px;
 }
